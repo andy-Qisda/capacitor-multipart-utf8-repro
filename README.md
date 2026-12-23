@@ -9,6 +9,8 @@ one byte per character instead of the UTF-8 bytes.
   (the same code is still on `main` / 9.2.1)
 - `capacitor.config.json`: `plugins.CapacitorHttp.enabled = true`
 - Platform: Android only. iOS and the web build send UTF-8 correctly.
+- Upstream issue: https://github.com/ionic-team/capacitor/issues/8833
+- Fix: https://github.com/ionic-team/capacitor/pull/8834
 
 ## What the app does
 
