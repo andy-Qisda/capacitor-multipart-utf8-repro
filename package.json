@@ -1,0 +1,21 @@
+{
+  "name": "capacitor-multipart-utf8-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal reproduction: CapacitorHttp on Android garbles non-ASCII multipart/form-data file and field names",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "echo-server": "node server/echo-server.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.7.2",
+    "@capacitor/core": "8.7.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.7.2",
+    "vite": "^7.3.1"
+  },
+  "license": "MIT"
+}

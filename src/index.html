@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multipart UTF-8 Repro</title>
+    <style>
+      body { font-family: sans-serif; padding: 16px; }
+      input { width: 100%; box-sizing: border-box; font-size: 16px; }
+      button { font-size: 16px; margin-top: 12px; padding: 8px 16px; }
+      pre { white-space: pre-wrap; word-break: break-all; background: #f4f4f4; padding: 8px; }
+    </style>
+  </head>
+  <body>
+    <h3>CapacitorHttp multipart UTF-8 repro</h3>
+    <label>Echo server URL</label>
+    <input id="url" value="http://10.0.2.2:3000/upload" />
+    <button id="send">Upload 電子發票.txt</button>
+    <pre id="out"></pre>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

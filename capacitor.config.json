@@ -1,0 +1,10 @@
+{
+  "appId": "com.example.multipartrepro",
+  "appName": "Multipart UTF-8 Repro",
+  "webDir": "dist",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
